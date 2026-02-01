@@ -1,0 +1,51 @@
+:root {
+  --blue: #0F2A44;
+  --green: #1E7F6B;
+  --yellow: #C9A227;
+  --red: #C62828;
+  --bg: #F7F9FB;
+  --card: #FFFFFF;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: #1F2937;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+button {
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+.badge.waiting { background: var(--yellow); color: #000; }
+.badge.served { background: var(--green); }
